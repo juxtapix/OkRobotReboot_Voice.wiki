@@ -11,7 +11,7 @@ And likewise, long before DARPA decided to fund their first research into voice 
 **1926 - Mr. Televox:**  
 
   - Westinghouse Electric Corporation built Mr. Televox, an robot shaped electrical box that was able to obey a human voice. - "Alexa's great-grandfather".   
- [link]
+ [link](http://history-computer.com/Dreamers/Elektro.html)
 
 **1939 - A important year for Voice Interfaces:**
 
