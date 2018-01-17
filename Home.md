@@ -19,7 +19,7 @@ And likewise, long before DARPA decided to fund their first research into voice 
   [link](https://www.youtube.com/watch?v=d3BcKtVv5U4&t=64s)
 
   - Homer Dudley (Bell Labs) is granted a patent for the Voder, US patent 2151091 A. It was the first attempt to electronically synthesize human speech by breaking it down into its acoustic components.  
-  [link] (https://www.youtube.com/watch?v=0rAyrmm7vv0)
+  [link](https://www.youtube.com/watch?v=0rAyrmm7vv0)
 
 > _It is important to remember that the transistor was only invented in 1947. Most of the computers until this moment would use relays. (Telex networks, automated telegraph, teleprinters)._
 
