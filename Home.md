@@ -16,6 +16,7 @@ And likewise, long before DARPA decided to fund their first research into voice 
 **1939 - A important year for Voice Interfaces:**
 
   - Elecktro the second robot built by Westinghouse was demoed at World's Fair in New York City. It was a relay-based robot that responds to the rhythm of voice commands and responded with witty pre-recorded remarks played from 78 rpm records.
+  [link](https://www.youtube.com/watch?v=d3BcKtVv5U4&t=64s)
 
   - Homer Dudley (Bell Labs) is granted a patent for the Voder, US patent 2151091 A. It was the first attempt to electronically synthesize human speech by breaking it down into its acoustic components.
 
