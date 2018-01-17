@@ -18,7 +18,8 @@ And likewise, long before DARPA decided to fund their first research into voice 
   - Elecktro the second robot built by Westinghouse was demoed at World's Fair in New York City. It was a relay-based robot that responds to the rhythm of voice commands and responded with witty pre-recorded remarks played from 78 rpm records.  
   [link](https://www.youtube.com/watch?v=d3BcKtVv5U4&t=64s)
 
-  - Homer Dudley (Bell Labs) is granted a patent for the Voder, US patent 2151091 A. It was the first attempt to electronically synthesize human speech by breaking it down into its acoustic components.
+  - Homer Dudley (Bell Labs) is granted a patent for the Voder, US patent 2151091 A. It was the first attempt to electronically synthesize human speech by breaking it down into its acoustic components.  
+  [link] (https://www.youtube.com/watch?v=0rAyrmm7vv0)
 
 > _It is important to remember that the transistor was only invented in 1947. Most of the computers until this moment would use relays. (Telex networks, automated telegraph, teleprinters)._
 
@@ -26,7 +27,8 @@ And likewise, long before DARPA decided to fund their first research into voice 
   - Bell Laboratories designed in 1952 the "Audrey" system, which recognized digits spoken by a single voice. (for possible use in telephone systems and processing numbers and calculations)
 
 **1962 - Shoebox:**
-  - Ten years later, IBM demonstrated at the 1962 World's Fair its "Shoebox" machine, which could understand 16 words spoken in English.
+  - Ten years later, IBM demonstrated at the 1962 World's Fair its "Shoebox" machine, which could understand 16 words spoken in English.  
+  [link](https://mediacenter.ibm.com/media/(1961)+Shoebox+-+IBM+Archives+(78-013)/0_4m2ynnkk)
 
 
 ### Interfacing with Computers using Voice
