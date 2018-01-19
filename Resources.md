@@ -12,6 +12,6 @@ https://nodeschool.io/
 https://learnpythonthehardway.org/book/
 
 audio
-[afplay](https://www.unix.com/os-x-apple-/267933-osx-afplay-command-line-audio-player-_manual_.html)
-[aplay](https://linux.die.net/man/1/aplay)
-[sox](http://sox.sourceforge.net/)
+[afplay](https://www.unix.com/os-x-apple-/267933-osx-afplay-command-line-audio-player-_manual_.html)  
+[aplay](https://linux.die.net/man/1/aplay)  
+[sox](http://sox.sourceforge.net/)  
