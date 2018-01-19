@@ -6,7 +6,7 @@
 
 **javascript**  
 https://developer.mozilla.org/en-US/docs/Web/JavaScript  
-https://github.com/workshopper/javascripting  
+https://nodeschool.io/  
 
 **python**  
 https://learnpythonthehardway.org/book/
