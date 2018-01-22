@@ -33,11 +33,11 @@ And likewise, long before DARPA decided to fund their first research into voice 
 
 ### Interfacing with Computers using Voice
 
-* Computer terminals (command-line interface)
+* A Computer that Speaks / Sings  
+* Computer terminals (command-line interface)  
 * The mother of all demos
     - Douglas Engelbart on 9 December, 1968:  
     https://www.youtube.com/playlist?list=PLCGFadV4FqU2yAqCzKaxnKKXgnJBUrKTE
-* A Computer that Speaks / Sings
 * Computer System Diagram
 
 ### Basic Voice Interface Diagram
