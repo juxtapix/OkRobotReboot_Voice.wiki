@@ -5,6 +5,7 @@
 [Command Line Crash Course](https://learnpythonthehardway.org/book/appendixa.html)
 
 **javascript**  
+https://eloquentjavascript.net/  
 https://developer.mozilla.org/en-US/docs/Web/JavaScript  
 https://nodeschool.io/  
 
