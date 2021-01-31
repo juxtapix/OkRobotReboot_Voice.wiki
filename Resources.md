@@ -23,3 +23,62 @@ https://learnpythonthehardway.org/book/
 [afplay](https://www.unix.com/os-x-apple-/267933-osx-afplay-command-line-audio-player-_manual_.html)  
 [aplay](https://linux.die.net/man/1/aplay)  
 [sox](http://sox.sourceforge.net/)  
+
+<br>
+
+---
+
+## Model Making
+
+### Prototyping Kit
+
+_Cardboard_
+- [Corrugated](https://www.dickblick.com/products/utrecht-corrugated-cardboard/)
+- [Chipboard](https://www.dickblick.com/products/all-purpose-chipboard/)
+
+_Cut_
+- [Box cutter](https://www.dickblick.com/products/olfa-snap-off-blade-utility-knife/)
+- [X-acto knife](https://www.dickblick.com/products/x-acto-1-knife/)
+- [Metal ruler](https://www.dickblick.com/products/alumicutter-rulers/)
+
+_Glue / Tape_
+- [Masking tape - tan](https://www.amazon.com/Scotch-Office-Masking-4-Inch-YardsTan/dp/B00347A8FS/ref=sxin_4_ac_d_rm?ac_md=0-0-bWFza2luZyB0YXBl-ac_d_rm&cv_ct_cx=masking+tape&keywords=masking+tape&pd_rd_i=B00347A8FS&pd_rd_r=9ac0a2ff-e54f-47db-b309-ab3f982c13b4&pd_rd_w=q6GPm&pd_rd_wg=IghD5&pf_rd_p=de19e82a-2d83-4ae8-9f5c-212586b8b9a0&pf_rd_r=5J6YYWTDFW9FYYAEVXCB&psc=1&qid=1583944809)
+- [Double sided tape](https://www.staples.com/scotch-double-sided-tape-with-dispenser-narrow-width-engineered-for-holding-1-2-x-6-94-yds-136/product_378988)
+- [Glue](https://www.amazon.com/Delta-108-Premium-Fabric-8-Ounce/dp/B0009GID0O/ref=sr_1_2?keywords=glue+sobo&qid=1583945017&sr=8-2)
+- [Hot glue gun / glue sticks](https://www.amazon.com/Glue-Surebonder-Mini-Temperature-Sticks/dp/B081K8PY3N/ref=sr_1_2_sspa?crid=1VOLCRWH6PYT&keywords=hot+glue+gun&qid=1583945041&sprefix=hot+glue%2Caps%2C167&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFZTkFONkpGTzRNVEcmZW5jcnlwdGVkSWQ9QTA4NjE0NzJLM0NIWTQxVFVHMTcmZW5jcnlwdGVkQWRJZD1BMTAzOTg5MDMwTUZNWklGUDVJTlUmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
+
+_Mechanisms_
+
+- [Fishing wire](https://www.amazon.com/Beadalon-Supplemax-Stringing-Material-Monofilament/dp/B006DRFACW/ref=sr_1_6?keywords=fishing+wire&qid=1583943133&sr=8-6)
+- [Chicago screws](https://www.amazon.com/Chicago-Screws-Plain-Pcs-Silver/dp/B00355AN4U)
+- [Paper rivets](https://www.staples.com/OIC-Brass-Plated-Round-Head-Fasteners-3-8-Head-1-Capacity/product_378814)
+- [Plastic Pop Rivets for Cardboard](https://www.adafruit.com/product/3822)
+
+
+_Optional_   
+- [Worbla - black or tan](https://www.dickblick.com/products/worblas-finest-art/)
+- [Heat gun / hair dryer](https://www.dickblick.com/products/wagner-studio-heat-tools/)
+- [Cutting Mat](https://www.amazon.com/US-Art-Supply-Professional-Scrapbooking/dp/B00L5I8RKQ/ref=sr_1_17?keywords=cutting+mat&qid=1583951607&sr=8-17)
+
+### Cardboard Resources
+
+Are.na Inspiration:   
+https://www.are.na/macumba-collective/cardboard-prototypes
+
+How to make a cardboard prototype:   
+https://www.youtube.com/watch?v=k_9Q-KDSb9o
+
+Cardboard Modeling:   
+https://web.archive.org/web/20180804234742/http://cardboardmodeling.com/
+
+Cardboard techniques:   
+http://www.judepullen.com/designmodelling/card-techniques/
+
+Fusion 360 - 3D Modeling for Cardboard Prototypes:   
+https://www.youtube.com/watch?v=kMjmMJSLYhk
+
+Fusion 360 - Slicer:   
+https://www.autodesk.com/products/fusion-360/blog/quick-tip-slicer-fusion-360/
+
+Unfolder  
+https://www.unfolder.app/
