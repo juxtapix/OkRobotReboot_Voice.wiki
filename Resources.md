@@ -2,7 +2,7 @@
 
 **Command Line Interface**  
 [Intro to Unix by Allison Parrish](http://www.decontextualize.com/teaching/rwet/introduction-and-unix-tutorial/)  
-[Command Line Crash Course](https://learnpythonthehardway.org/book/appendixa.html)
+[Command Line Crash Course](https://learnpythonthehardway.org/book/appendixa.html)   
 [List of Command Line Commands](https://www.codecademy.com/articles/command-line-commands)
 
 **javascript**  
