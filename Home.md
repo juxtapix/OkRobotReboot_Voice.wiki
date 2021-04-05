@@ -62,11 +62,12 @@ In this class, students will be introduced to Arduino Nano BLE Sense, Google Tea
 - Intro to Machine Vision
 - Machine Vision & Actuators
 
-#### #10: Aesthetics & Politics (04/07/2021)
-- Discussion
+#### #10: Pin-up and Guest Speaker (04/07/2021)
+- Pin-up (Telerobotics)
 - Guest Speaker
 
-#### #11: OpenMV (04/14/2021)
+#### #11: Aesthetics & Politics (04/14/2021)
+- Aesthetics & Politics
 - OpenMV
 - Machine Vision in Microcontrollers
 - Final project proposal
