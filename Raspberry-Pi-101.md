@@ -19,6 +19,8 @@ It is important to remember that the Pi uses a 3.3v logic level for all *inputs*
 
 https://www.raspberrypi.org/documentation/usage/gpio/
 
+https://pinout.xyz/#
+
 On terminal type the command ` pinout`    
 
 ***blink.py***  
