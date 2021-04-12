@@ -84,3 +84,17 @@ https://www.autodesk.com/products/fusion-360/blog/quick-tip-slicer-fusion-360/
 
 Unfolder  
 https://www.unfolder.app/
+
+### Mechanisms Resources
+
+507 Mechanical Movements   
+http://507movements.com/
+
+Introduction to Mechanisms (CMU)   
+https://www.cs.cmu.edu/~rapidproto/mechanisms/tablecontents.html
+
+Mechanisms Simulations by Nguyen Duc Thang    
+https://www.youtube.com/user/thang010146/videos
+
+Compliant Mechanisms / Flexures     
+https://www.compliantmechanisms.byu.edu/   
