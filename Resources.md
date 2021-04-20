@@ -159,6 +159,7 @@ Couplers:
    - <a href=http://www.mcmaster.com/#universal-joints/>joints</a>   
 
 Bearings:
+   - <a href=https://www.vxb.com/>vxb</a>
    - <a href=http://www.mcmaster.com/#standard-ball-and-roller-bearings/>ball</a>   
    - <a href=http://www.mcmaster.com/#standard-thrust-bearings/>thrust</a>   
    - <a href=http://www.mcmaster.com/#standard-linear-bearings/>linear</a>   
