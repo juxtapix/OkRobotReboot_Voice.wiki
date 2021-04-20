@@ -111,6 +111,9 @@ Hobby Robot Kits, Parts and Sensors:
 Materials:   
    - <a href=http://www.mcmaster.com/#plastic-raw-materials>plastic</a>   
    - <a href=http://www.mcmaster.com/#metal-raw-materials>metal</a>   
+     * <a href=https://www.discountsteel.com>steel</a> 
+     * <a href=https://www.onlinemetals.com>stainless</a> 
+     * <a href=https://www.sackinmetal.com>titanium</a> 
    - <a href=http://www.mcmaster.com/#rubber-raw-materials>rubber</a>   
    - <a href=http://www.mcmaster.com/#foam-rubber-raw-materials>foam</a>   
    - <a href=https://www.mcmaster.com/garolite>garolite</a>       
