@@ -89,13 +89,21 @@ https://www.unfolder.app/
 
 ## Prototyping Robots
 
-Hobby Robot Kits and Parts:
+Hobby Robot Kits, Parts and Sensors:
 
 - https://www.pololu.com/
+- https://www.hobbyking.com/
 - https://www.dfrobot.com/
 - https://www.servocity.com/
 - https://www.robotshop.com/
+- https://www.robotmarketplace.com/
+- https://www.fingertechrobotics.com/
+- https://banebots.com/
+- https://www.endbots.com
+- https://www.botkits.com/
+- http://www.robotpower.com/
 - https://www.sparkfun.com/
+- https://www.adafruit.com/
 
 
 ### Prototyping Materials
