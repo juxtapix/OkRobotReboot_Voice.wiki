@@ -115,7 +115,7 @@ This class will be highly participatory. You are expected to contribute to discu
 #### TEACHING STYLE
 Classes will be a mixture of synchronous lectures, workshops, pinups, discussions, hands-on demos, and asynchronous tutorials/materials.
 
-#### Terminology   
+#### TERMINOLOGY   
 The field of Electronics, Electrical Engineering, and Technology in general, has traditionally presented outdated, archaic, problematic, ableist, and racist language. This class will make use of inclusive and gender-neutral terminology. [Suggestions/Alternatives](Terminology) 
 
 #### INCLUSIVITY
