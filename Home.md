@@ -115,8 +115,11 @@ This class will be highly participatory. You are expected to contribute to discu
 #### TEACHING STYLE
 Classes will be a mixture of synchronous lectures, workshops, pinups, discussions, hands-on demos, and asynchronous tutorials/materials.
 
+#### Terminology   
+The field of Electronics, Electrical Engineering, and Technology in general, has traditionally presented outdated, archaic, problematic, ableist, and racist language. This class will make use of inclusive and gender-neutral terminology. [Suggestions/Alternatives](Terminology) 
+
 #### INCLUSIVITY
-This class it is a harassment-free, and inclusive space for everyone, regardless of gender, sexual orientation, gender identity or expression, disability, physical appearance, age, race, ethnicity, political affiliation, national origin, or religion — and not limited to these aspects. [ITP/IMA - Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
+This class is a harassment-free, and inclusive space for everyone, regardless of gender, sexual orientation, gender identity or expression, disability, physical appearance, age, race, ethnicity, political affiliation, national origin, or religion — and not limited to these aspects. [ITP/IMA - Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
 
 #### COURSE SCHEDULE
 The course will meet once (1) time per week, on Wednesdays, for two hours and thirty minutes (2:30) for a total of 14 weeks.
