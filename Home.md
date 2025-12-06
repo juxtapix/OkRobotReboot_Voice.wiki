@@ -1,4 +1,4 @@
-# Ok Robot Reboot - Voice
+# Ok Robot Reboot [Voice]
 
 Pedro Oliveira   
 pedro.itp(at)nyu.edu   
