@@ -1,10 +1,10 @@
-# Ok Robot Reboot [ITP]
+# Ok Robot Reboot - Voice
 
 Pedro Oliveira   
 pedro.itp(at)nyu.edu   
 [Office hours](https://itp.nyu.edu/help/in-person-help/office-hours/)   
-NYU ITP, Fall 2020   
-**Wednesday 03:20 - 5:50 PM EST**    
+NYU ITP, Spring 2026   
+**Tuesday 3:20pm to 5:50pm PM EST**    
 
 <br>
 
@@ -17,69 +17,39 @@ From HAL 9000 to early automatons, this class presents an overview of history, m
 
 Discussions and explorations will emphasize the cultural, political, and technical aspects. Over the course of the semester, students will interrogate and deconstruct examples of Robots (in sci-fi, popular culture, art installations, assistive tech, connected devices), and design their own systems by appropriating existing technologies.
 
-In this class, students will be introduced to Arduino Nano BLE Sense, Google Teachable Machines, AIY kit, OpenMV cam, and Actuators.
-
-:warning: **NOTE: This Syllabus was updated for remote instruction**   
+In this 7-week class, students will be introduced to Voice Interface concepts (TTS, STT, ML), as well as the ESP32, Google Teachable Machines, and the AIY kit - VOICE. 
 
 <br>
 
 ## Syllabus
 
-#### #1: Introduction (02/03/2021)
+#### #1: Introduction
 - Goals and Requirements
 - Formula of Computation
 - Lecture: Robots before computers as we know
 - Robotic Interfaces, BOTs, and Automatons
 
-#### #2: Text to Speech (02/10/2021)
+#### #2: Text to Speech
 - Intro to Voice Interfaces
 - Speech Synthesis
 
-#### #3: Speech to Text (02/17/2021)
+#### #3: Speech to Text
 - Speech Recognition
 - Expectation and Accuracy
 - Discussion: Design challenges
 
-#### #4: Art & Robots (02/24/2021)
+#### #4: Art & Robots
 - Robotic Art
 - Guest Speaker
 
-#### #5: Artificial Intelligence + Voice (03/03/2021)
-- Voice Ai
+#### #5: Artificial Intelligence + Voice
+- Voice AI
 - Machine Learning + Physical Computing
 
-#### #6: AIY Kit (03/10/2021)
-- AIY kit (Raspberry Pi)
+#### #6: AIY Kit Voice
+- AIY Kit Voice (Raspberry Pi)
 
-#### #7: Pin-Up (03/17/2021)
-- Midterm Presentation
-
-#### #8: Designing Intelligence (03/24/2021)
-- Bio-inspired robotic intelligence
-- Telerobotics
-
-#### #9: Machine Vision (03/31/2021)
-- Intro to Machine Vision
-- Machine Vision & Actuators
-
-#### #10: Pin-up and Guest Speaker (04/07/2021)
-- Pin-up (Telerobotics)
-- Guest Speaker
-
-#### #11: Aesthetics & Politics (04/14/2021)
-- Aesthetics & Politics
-- OpenMV
-- Machine Vision in Microcontrollers
-- Final project proposal
-
-#### #12: Actuators & Robotics (04/21/2021)
-- Actuators   
-- Numerical control
-
-#### #13: Work Session (04/28/2021)
-- In-Class work / help session
-
-#### #14: Critique (05/05/2021)
+#### #7: Final
 - Final Presentation and Critique
 
 
