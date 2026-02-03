@@ -40,7 +40,6 @@ In this 7-week class, students will be introduced to Voice Interface concepts (T
 
 #### #4: Art & Robots
 - Robotic Art
-- Guest Speaker
 
 #### #5: Artificial Intelligence + Voice
 - Voice AI
