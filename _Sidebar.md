@@ -1,6 +1,7 @@
 ## [Syllabus](Home)
 ## [Class 01](01.-Intro)
 ## [Class 02](02.-TTS)
+## [Class 03](03.-STT)
 
 ### [Resources](Resources)
 ### [Resources_Node](Resources_Node)
