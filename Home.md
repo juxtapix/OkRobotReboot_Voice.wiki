@@ -41,11 +41,11 @@ In this 7-week class, students will be introduced to Voice Interface concepts (T
 #### #4: Art & Robots
 - Robotic Art
 
-#### #5: Artificial Intelligence + Voice
-- Voice AI
+#### #5: Designing Intelligence
+- BEAM Bots
 - Machine Learning + Physical Computing
 
-#### #6: AIY Kit Voice
+#### #6: Artificial Intelligence + Voice
 - AIY Kit Voice (Raspberry Pi)
 
 #### #7: Final
