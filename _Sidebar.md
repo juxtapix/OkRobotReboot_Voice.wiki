@@ -4,6 +4,7 @@
 ## [Class 03](03.-STT)
 ## [Class 04](04.-Robotic-Art)
 ## [Class 05](05.-Designing-Intelligence)
+## [Class 06](06.-Artificial-Intelligence)
 
 ## [Blogs](blogs)
 
