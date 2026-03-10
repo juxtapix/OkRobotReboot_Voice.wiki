@@ -5,6 +5,7 @@
 ## [Class 04](04.-Robotic-Art)
 ## [Class 05](05.-Designing-Intelligence)
 ## [Class 06](06.-Artificial-Intelligence)
+## [Class 07](07.-Final)
 
 ## [Blogs](blogs)
 
